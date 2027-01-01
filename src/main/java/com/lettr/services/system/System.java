@@ -30,7 +30,7 @@ public class System extends BaseService {
     /**
      * Validate the configured API key and return associated team information.
      *
-     * @return team ID and timestamp
+     * @return team ID, data region and timestamp
      * @throws LettrException if the request fails (e.g. 401 for invalid key)
      */
     @Nonnull
