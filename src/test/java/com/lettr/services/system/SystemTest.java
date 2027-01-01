@@ -24,9 +24,19 @@ class SystemTest {
 
     @Test
     void authCheckResponseDeserializes() {
+        String json = "{\"team_id\":123,\"region\":\"eu\",\"timestamp\":\"2024-01-15T10:30:00.000Z\"}";
+        AuthCheckResponse response = gson.fromJson(json, AuthCheckResponse.class);
+        assertEquals(123, response.getTeamId());
+        assertEquals("eu", response.getRegion());
+        assertEquals("2024-01-15T10:30:00.000Z", response.getTimestamp());
+    }
+
+    @Test
+    void authCheckResponseDeserializesWithoutRegion() {
         String json = "{\"team_id\":123,\"timestamp\":\"2024-01-15T10:30:00.000Z\"}";
         AuthCheckResponse response = gson.fromJson(json, AuthCheckResponse.class);
         assertEquals(123, response.getTeamId());
+        assertNull(response.getRegion());
         assertEquals("2024-01-15T10:30:00.000Z", response.getTimestamp());
     }
 
