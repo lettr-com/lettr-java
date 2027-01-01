@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.8.0] - 2027-01-01
+
 ### Added
 
 - **`getRegion()` on the auth check response** - the data region of the team's account, `"eu"` or `"us"`. `null` when the API does not send it.
@@ -260,7 +262,8 @@ Initial release.
 - Bearer token auth, Gson-based JSON serialization
 - Structured exceptions: `LettrException`, `LettrApiException`, `LettrValidationException`
 
-[Unreleased]: https://github.com/lettr/lettr-java/compare/v1.7.0...HEAD
+[Unreleased]: https://github.com/lettr/lettr-java/compare/v1.8.0...HEAD
+[1.8.0]: https://github.com/lettr/lettr-java/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/lettr/lettr-java/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/lettr/lettr-java/compare/v1.5.1...v1.6.0
 [1.5.1]: https://github.com/lettr/lettr-java/compare/v1.5.0...v1.5.1
